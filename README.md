@@ -161,8 +161,6 @@ This project is open source and available under the MIT License. See the LICENSE
 
 ## Contact 📧
 
-## 👨‍💻 Author
-
 **Saurabh Chauhan**
 
 - Portfolio: [Saurabh-Portfolio](https://saurabh-s-w-e.vercel.app/)
@@ -171,6 +169,11 @@ This project is open source and available under the MIT License. See the LICENSE
 
 ---
 
-
-
 <div align="center">
+
+
+**Made with ❤️ by Saurabh Chauhan**
+
+⭐ If you found this helpful, please consider giving it a star!
+
+</div>
