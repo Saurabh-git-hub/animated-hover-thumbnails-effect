@@ -5,7 +5,7 @@ A beautiful and interactive project gallery showcase with smooth animated thumbn
 ## Demo 🎬
 ![Project Demo](/animated-hover-thumbnails-effect.gif)
 
-- [Live-Link](https://github.com/yourusername)
+- [Live-Link](https://saurabh-git-hub.github.io/animated-hover-thumbnails-effect/)
 
 Each project features a custom thumbnail image that animates smoothly as you interact with the gallery.
 
